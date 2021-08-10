@@ -1,0 +1,4 @@
+node_modules
+db.sqlite
+.eslintrc.js
+config.bat
